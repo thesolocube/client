@@ -1,0 +1,116 @@
+/* Styles pour l'interface de chat améliorée */
+
+/* Effet de survol pour les boutons */
+.button:hover {
+    -fx-opacity: 0.9;
+}
+
+.button:pressed {
+    -fx-opacity: 0.8;
+}
+
+/* Style pour les champs de texte */
+.text-field, .password-field {
+    -fx-background-insets: 0;
+    -fx-padding: 8 12;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(52,152,219,0.3), 5, 0, 0, 0);
+}
+
+/* Style pour la zone de chat */
+.text-area {
+    -fx-background-insets: 0;
+    -fx-padding: 10;
+    -fx-font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+
+.text-area .content {
+    -fx-background-color: #fafafa;
+}
+
+/* Style pour la liste des utilisateurs */
+.list-view {
+    -fx-background-insets: 0;
+}
+
+.list-view .list-cell {
+    -fx-padding: 8 12;
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+}
+
+.list-view .list-cell:selected {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+.list-view .list-cell:hover {
+    -fx-background-color: #ecf0f1;
+}
+
+.list-view .list-cell:selected:hover {
+    -fx-background-color: #2980b9;
+}
+
+/* Scrollbar personnalisée */
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-background-radius: 5;
+    -fx-pref-width: 12;
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: #ecf0f1;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #95a5a6;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #7f8c8d;
+}
+
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-background-radius: 5;
+    -fx-pref-height: 12;
+}
+
+.scroll-bar:horizontal .track {
+    -fx-background-color: #ecf0f1;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #95a5a6;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar:horizontal .thumb:hover {
+    -fx-background-color: #7f8c8d;
+}
+
+/* Style pour les labels */
+.label {
+    -fx-font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+
+/* Amélioration de la zone de scroll */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
